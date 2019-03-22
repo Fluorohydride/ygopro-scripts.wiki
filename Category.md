@@ -34,7 +34,7 @@ Usage: 84749824 神の警告
 
 
 ### Operation info:
-※ Operation info only contains actions in mandatory parts unless otherwise stated(CATEGORY_HANDES).
+※Operation info only contains actions in mandatory parts unless otherwise stated(CATEGORY_HANDES).
 
 * CATEGORY_ANNOUNCE
 
