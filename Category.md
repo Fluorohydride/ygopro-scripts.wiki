@@ -3,7 +3,7 @@
 * CATEGORY_DRAW
 * CATEGORY_SEARCH
 
-Effects taht include "send cards to grave", "draw cards", or "search cards from deck".  
+Effects that include "send cards to grave", "draw cards", or "search cards from deck".  
 Usage: 14558127 灰流うらら
 
 * CATEGORY_DISABLE_SUMMON
@@ -23,7 +23,7 @@ Usage: 67688478 ヂェミナイ・デビル
 
 * CATEGORY_NEGATE
 
-Effects that negate the activaion.  
+Effects that negate the activation.  
 Usage: Excluding "negate the activation of spell/trap cards" from "destroy cards on field".  
 44508094 スターダスト・ドラゴン
 
@@ -31,6 +31,11 @@ Usage: Excluding "negate the activation of spell/trap cards" from "destroy cards
 
 Effects that include "special summon".  
 Usage: 84749824 神の警告
+
+* CATEGORY_GRAVE_ACTION
+
+Effects that include grave effect ignore CATEGORY_TOHAND, CATEGORY_TODECK, CATEGORY_TOEXTRA, CATEGORY_SPECIAL_SUMMON and CATEGORY_REMOVE.  
+Usage: 73642296 屋敷わらし
 
 
 ### Operation info:
@@ -88,3 +93,17 @@ Usage: GLOBALFLAG_SPSUMMON_COUNT、47355498 王家の眠る谷－ネクロバレ
 
 Effects that would send cards to hand.  
 Usage: 54762426 埋蔵金の地図、983995 リ・バウンド、47355498 王家の眠る谷－ネクロバレー
+
+
+### unused category:
+* CATEGORY_RELEASE
+* CATEGORY_SUMMON
+* CATEGORY_TOKEN
+* CATEGORY_POSITION
+* CATEGORY_CONTROL(25774450 死のマジック・ボックス use CATEGORY_CONTROL, but that script can update.)
+* CATEGORY_DISABLE
+* CATEGORY_EQUIP
+* CATEGORY_ATKCHANGE
+* CATEGORY_DEFCHANGE
+* CATEGORY_COUNTER
+* CATEGORY_LVCHANGE
