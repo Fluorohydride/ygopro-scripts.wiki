@@ -91,7 +91,7 @@ Usage: 47355498 王家の眠る谷－ネクロバレー
 * CATEGORY_SPECIAL_SUMMON
 
 Effects that would special summon monsters.  
-Usage: GLOBALFLAG_SPSUMMON_COUNT、47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わらし
+Usage: 47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わらし
 
 * CATEGORY_TOHAND
 
