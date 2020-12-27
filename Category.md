@@ -39,7 +39,7 @@ Usage: 73642296 屋敷わらし
 
 
 ### Operation info:
-※Operation info only contains actions in mandatory parts unless otherwise stated(CATEGORY_HANDES, CATEGORY_SPECIAL_SUMMON).
+※Operation info only contains actions in mandatory parts unless otherwise stated (CATEGORY_HANDES, CATEGORY_SPECIAL_SUMMON).
 
 * CATEGORY_ANNOUNCE
 
@@ -92,8 +92,8 @@ Usage: 47355498 王家の眠る谷－ネクロバレー
 
 1. Effects that include "special summon monsters from deck".  
 Usage: 14558127 灰流うらら  
-2. Effects that would special summon monsters.  
-Usage: 47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わらし
+2. Effects that include "special summon monsters from grave".  
+Usage: 47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わらし、98127546 閉ザサレシ世界ノ冥神
 
 * CATEGORY_TOHAND
 
