@@ -18,7 +18,7 @@ Usage: 47679935 暴走魔法陣
 
 * CATEGORY_HANDES
 
-Effects which include "discard your opponent's hands".  
+Effects that include "discard your opponent's hands".  
 Usage: 67688478 ヂェミナイ・デビル  
 
 * CATEGORY_NEGATE
@@ -39,7 +39,7 @@ Usage: 73642296 屋敷わらし
 
 
 ### Operation info:
-※Operation info only contains actions in mandatory parts unless otherwise stated(CATEGORY_HANDES).
+※Operation info only contains actions in mandatory parts unless otherwise stated(CATEGORY_HANDES, CATEGORY_SPECIAL_SUMMON).
 
 * CATEGORY_ANNOUNCE
 
@@ -73,7 +73,7 @@ Usage: 80863132 無効
 
 * CATEGORY_HANDES
 
-Effects that include discarding hands.  
+Effects that include "discarding hands".  
 Usage: 26084285 墓守の監視者、67688478 ヂェミナイ・デビル
 
 * CATEGORY_REMOVE
@@ -90,7 +90,9 @@ Usage: 47355498 王家の眠る谷－ネクロバレー
 
 * CATEGORY_SPECIAL_SUMMON
 
-Effects that would special summon monsters.  
+1. Effects that include "special summon monsters from deck".  
+Usage: 14558127 灰流うらら  
+2. Effects that would special summon monsters.  
 Usage: 47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わらし
 
 * CATEGORY_TOHAND
