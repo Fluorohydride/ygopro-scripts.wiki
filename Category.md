@@ -47,7 +47,7 @@ Usage: 73642296 屋敷わらし
 Usage: 73642296 屋敷わらし, 98127546 閉ザサレシ世界ノ冥神
 
 ### Operation info:
-※Operation info only contains actions in mandatory parts unless otherwise stated (CATEGORY_HANDES, Necrovalley-related operation).
+※Operation info only contains actions in mandatory parts unless otherwise stated (CATEGORY_HANDES, Necrovalley-related).
 
 * CATEGORY_ANNOUNCE
 
