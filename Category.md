@@ -38,7 +38,7 @@ Usage: 84749824 神の警告
 
 * CATEGORY_GRAVE_ACTION
 
-  Effects that include "move a card from the GY without Special Summon" in the optional part.  
+  Effects that include "move a card from the GY (except Special Summon)" in the optional part.  
 Usage: 73642296 屋敷わらし
 
 * CATEGORY_GRAVE_SPSUMMON
@@ -47,7 +47,7 @@ Usage: 73642296 屋敷わらし
 Usage: 73642296 屋敷わらし, 98127546 閉ザサレシ世界ノ冥神
 
 ### Operation info:
-※Operation info only contains actions in mandatory parts unless otherwise stated (CATEGORY_HANDES, CATEGORY_SPECIAL_SUMMON).
+※Operation info only contains actions in mandatory parts unless otherwise stated (CATEGORY_HANDES, Necrovalley-related operation).
 
 * CATEGORY_ANNOUNCE
 
@@ -84,11 +84,13 @@ Usage: 80863132 無効
   Effects that include "discarding hands".  
 Usage: 26084285 墓守の監視者、67688478 ヂェミナイ・デビル
 
+Necrovalley-related operation:  
 * CATEGORY_REMOVE
 * CATEGORY_TODECK
 * CATEGORY_TOEXTRA
 
   Effects that would banish cards, or send cards to the deck/extra deck.  
+For Necrovalley-related effects, See [#1563](https://github.com/Fluorohydride/ygopro-scripts/pull/1563).  
 Usage: 47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わらし
 
 * CATEGORY_LEAVE_GRAVE
@@ -97,20 +99,14 @@ Usage: 47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わら�
 Usage: 47355498 王家の眠る谷－ネクロバレー
 
 * CATEGORY_SPECIAL_SUMMON
-
-  For "Special Summon from the Grave":  
-it is set only when the effect will Special Summon or move cards from grave in mandatory part.  
-("Special Summon or Send to Hand" in mandatory part will set the info.)
-
-  Otherwise:  
-It is set only when the effect will certainly Special Summon in mandatory part.  
-("Special Summon or Send to Hand" in mandatory part will not set the info.)
-
-  Usage: 47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わらし、98127546 閉ザサレシ世界ノ冥神
+   Effects that would Special Summon.  
+For Necrovalley-related effects, See [#1563](https://github.com/Fluorohydride/ygopro-scripts/pull/1563).  
+Usage: 47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わらし、98127546 閉ザサレシ世界ノ冥神
 
 * CATEGORY_TOHAND
 
   Effects that would send cards to hand.  
+For Necrovalley-related effects, See [#1563](https://github.com/Fluorohydride/ygopro-scripts/pull/1563).  
 Usage: 54762426 埋蔵金の地図、983995 リ・バウンド、47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わらし
 
 
