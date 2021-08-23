@@ -1,4 +1,7 @@
 ### Effect category:
+Effects that ***include*** some actions.  
+If the action A will probably be done when the effect resolves, the effect is considered "including A".
+
 * CATEGORY_DECKDES
 
   Effects that include "Send a card from the Deck to the GY" or "Special Summon from the Deck".  
@@ -47,7 +50,8 @@ Usage: 73642296 屋敷わらし
 Usage: 73642296 屋敷わらし, 98127546 閉ザサレシ世界ノ冥神
 
 ### Operation info:
-※Operation info only contains actions in mandatory parts unless otherwise stated (CATEGORY_HANDES, Necrovalley-related).
+Effects that ***would*** do some actions.  
+Operation info only contains actions in mandatory parts, except CATEGORY_HANDES and Necrovalley-related categories.
 
 * CATEGORY_ANNOUNCE
 
