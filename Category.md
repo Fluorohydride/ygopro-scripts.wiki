@@ -103,6 +103,7 @@ Usage: 47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わら�
 Usage: 47355498 王家の眠る谷－ネクロバレー
 
 * CATEGORY_SPECIAL_SUMMON
+
    Effects that would Special Summon.  
 For Necrovalley-related effects, See [#1563](https://github.com/Fluorohydride/ygopro-scripts/pull/1563).  
 Usage: 47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わらし、98127546 閉ザサレシ世界ノ冥神
