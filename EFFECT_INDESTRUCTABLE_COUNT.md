@@ -1,6 +1,8 @@
-1. temporary
-count_limit: count
+## temporary
+
+count_limit: count  
 value: condition
 
-2. continuous
+## continuous
+
 value: count per turn
