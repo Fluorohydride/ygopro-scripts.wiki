@@ -1,4 +1,4 @@
-### Effect category:
+## Effect category:
 Effects that ***include*** some actions.  
 If the action A will probably be done when the effect resolves, the effect is considered "including A".
 
@@ -49,7 +49,7 @@ Usage: 73642296 屋敷わらし
   Effects that include "Special Summon a Monster Card(s) from the GY" in the optional part.  
 Usage: 73642296 屋敷わらし, 98127546 閉ザサレシ世界ノ冥神
 
-### Operation info:
+## Operation info:
 Effects that ***would*** do some actions.  
 Operation info only contains actions in mandatory parts, except CATEGORY_HANDES and Necrovalley-related categories.
 
@@ -88,7 +88,8 @@ Usage: 80863132 無効
   Effects that include "discarding hands".  
 Usage: 26084285 墓守の監視者、67688478 ヂェミナイ・デビル
 
-Necrovalley-related operation:  
+### Necrovalley-related operation
+Common:
 * CATEGORY_REMOVE
 * CATEGORY_TODECK
 * CATEGORY_TOEXTRA
@@ -97,10 +98,11 @@ Necrovalley-related operation:
 For Necrovalley-related effects, See [#1563](https://github.com/Fluorohydride/ygopro-scripts/pull/1563).  
 Usage: 47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わらし
 
-* CATEGORY_LEAVE_GRAVE
+* CATEGORY_TOHAND
 
-  Effects that would do other grave actions.  
-Usage: 47355498 王家の眠る谷－ネクロバレー
+  Effects that would send cards to hand.  
+For Necrovalley-related effects, See [#1563](https://github.com/Fluorohydride/ygopro-scripts/pull/1563).  
+Usage: 54762426 埋蔵金の地図、983995 リ・バウンド、47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わらし
 
 * CATEGORY_SPECIAL_SUMMON
 
@@ -108,14 +110,13 @@ Usage: 47355498 王家の眠る谷－ネクロバレー
 For Necrovalley-related effects, See [#1563](https://github.com/Fluorohydride/ygopro-scripts/pull/1563).  
 Usage: 47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わらし、98127546 閉ザサレシ世界ノ冥神
 
-* CATEGORY_TOHAND
+Necrovalley only:
+* CATEGORY_LEAVE_GRAVE
 
-  Effects that would send cards to hand.  
-For Necrovalley-related effects, See [#1563](https://github.com/Fluorohydride/ygopro-scripts/pull/1563).  
-Usage: 54762426 埋蔵金の地図、983995 リ・バウンド、47355498 王家の眠る谷－ネクロバレー、73642296 屋敷わらし
+  Effects that would do other grave actions.  
+Usage: 47355498 王家の眠る谷－ネクロバレー
 
-
-### unused category:
+## unused category:
 * CATEGORY_RELEASE
 * CATEGORY_SUMMON
 * CATEGORY_TOKEN
