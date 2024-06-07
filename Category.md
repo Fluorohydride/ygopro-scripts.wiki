@@ -1,4 +1,4 @@
-## Effect category:
+## Effect category
 Effects that ***include*** some actions.  
 If the action A will probably be done when the effect resolves, the effect is considered "including A".
 
@@ -49,7 +49,7 @@ Usage: 73642296 屋敷わらし
   Effects that include "Special Summon a Monster Card(s) from the GY" in the optional part.  
 Usage: 73642296 屋敷わらし, 98127546 閉ザサレシ世界ノ冥神
 
-## Operation info:
+## Operation info
 Effects that ***would*** do some actions.  
 Operation info only contains actions in mandatory parts, except CATEGORY_HANDES and Necrovalley-related categories.
 
@@ -116,7 +116,7 @@ Necrovalley only:
   Effects that would do other grave actions.  
 Usage: 47355498 王家の眠る谷－ネクロバレー
 
-## unused category:
+## Unused category
 * CATEGORY_RELEASE
 * CATEGORY_SUMMON
 * CATEGORY_TOKEN
