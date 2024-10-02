@@ -117,6 +117,7 @@ Necrovalley only:
 Usage: 47355498 王家の眠る谷－ネクロバレー
 
 ## Unused category
+* CATEGORY_TOGRAVE
 * CATEGORY_RELEASE
 * CATEGORY_SUMMON
 * CATEGORY_TOKEN
